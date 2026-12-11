@@ -1,6 +1,6 @@
 cask "wowli" do
-  version "0.3.4"
-  sha256 "ea2555450f9e32efb6d61fa38404876a023e58ad29f4cd52f43b94ce2f80d810"
+  version "0.4.0"
+  sha256 "03c1f98c9b64c428376692e5c44aa9b37b6dfe8d50d18cf894f7ce77798645b1"
 
   url "https://wowli.gogoxgo.com/downloads/Wowli-#{version}.dmg"
   name "Wowli"
